@@ -3,15 +3,17 @@ Analysis codes for the companion papers on mountain biodiversity
 
 **Humboldt's enigma: What causes global patterns of mountain biodiversity?**
 
-Carsten Rahbek, Michael K. Borregaard, Robert K. Colwell, Bo Dalsgaard, Ben G. Holt, Naia Morueta-Holme, David Nogues-Bravo, Robert J. Whittaker & Jon Fjeldså
+Carsten Rahbek†, Michael K. Borregaard†, Robert K. Colwell, Bo Dalsgaard, Ben G. Holt, Naia Morueta-Holme, David Nogues-Bravo, Robert J. Whittaker & Jon Fjeldså
 
 Science 365: 1108–1113, 2019. [doi:10.1126/science.aax0149](https://doi.org/10.1126/science.aax0149)
 
 **Building mountain biodiversity: Geological and evolutionary processes**
 
-Carsten Rahbek, Michael K. Borregaard, Alexandre Antonelli, Robert K. Colwell, Ben G. Holt, David Nogues-Bravo, Christian M. Ø. Rasmussen, Katherine Richardson, Minik T. Rosing, Robert J. Whittaker & Jon Fjeldså
+Carsten Rahbek†, Michael K. Borregaard†, Alexandre Antonelli, Robert K. Colwell, Ben G. Holt, David Nogues-Bravo, Christian M. Ø. Rasmussen, Katherine Richardson, Minik T. Rosing, Robert J. Whittaker & Jon Fjeldså
 
 Science 365: 1114–1119, 2019. [doi:10.1126/science.aax0151](https://doi.org/10.1126/science.aax0151)
+
+† These authors contributed equally to both papers.
 
 The two papers were developed as a single project and later split into two manuscripts, so they share one analytical pipeline. This folder contains the codes for the analyses in both papers. No data files are included.
 
